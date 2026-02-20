@@ -2,7 +2,6 @@ import streamlit as st
 import numpy as np
 import pickle
 
-# -------- LOAD MODEL USING PICKLE -------- #
 
 with open("loan_model.pkl", "rb") as f:
     model = pickle.load(f)
